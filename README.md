@@ -58,5 +58,5 @@ I will get back to you as fast as I can with the Pro password.
 ----------------------------------------
 
 ChatGPT Mini AI
-Created by Devin Bussing
+Created by 
 ----------------------------------------
